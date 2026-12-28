@@ -1,0 +1,12 @@
+{
+  "name": "lapi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Çocuklar için yaratıcı parçacık oyunu: yakala, yap, süsle, oyla.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

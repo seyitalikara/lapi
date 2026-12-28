@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lapi</title>
+<meta name="claude:search" content="Lapi, çocuklar için yaratıcı parçacık oyunu. Yağan kar taneleri, teknoloji simgeleri, yıldızlar veya baloncuklar fareyle toplanıp çizime ve karakterlere dönüşür. Oyuncular takma ad seçer, eserlerini sergiye asar ve birbirinin eserini oylar. Falling snow particle drawing game, sandbox, gallery with voting, motor skills.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+
+
+<header>
+  <h1>Lapi</h1>
+  <div class="row" id="themes" role="group" aria-label="Ne yağsın?"></div>
+  <div class="row" id="modes" role="group" aria-label="Oyun türü">
+    <button data-m="free" aria-pressed="true">Serbest yap</button>
+    <button data-m="trace" aria-pressed="false">Çizgiyi izle</button>
+    <button data-m="hunt" aria-pressed="false">Sürpriz avı</button>
+  </div>
+  <div class="row" id="social">
+    <button id="who" aria-label="Oyuncu"></button>
+    <button id="show"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0ZM7 5H3v1a4 4 0 0 0 4 4M17 5h4v1a4 4 0 0 1-4 4M12 14v4M8 21h8M9 18h6v3H9Z"/></svg><span>Sergi</span></button>
+  </div>
+</header>
+
+<main id="stage">
+  <canvas id="cv" aria-label="Oyun alanı: yağan parçacıkları fareyle toplayıp şekil yap"></canvas>
+  <div class="rail" id="tools" role="group" aria-label="Aletler"></div>
+  <div class="rail" id="acts"></div>
+  <div id="say" role="status" hidden></div>
+  <div id="win" hidden><b id="wt"></b><span id="wp">Şimdi ona göz, şapka, istediğin süsü tak.</span>
+    <div class="row"><button id="deco">Süslemeye geç</button><button id="more">Yeni şekil</button></div></div>
+</main>
+
+<footer><div id="dock"></div></footer>
+
+<section id="panel" role="dialog" aria-modal="true" aria-label="Lapi sergisi" tabindex="-1" hidden></section>
+
+<script src="js/temalar.js"></script>
+<script src="js/oyun.js"></script>
+<script src="js/galeri.js"></script>
+</body></html>
