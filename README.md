@@ -35,8 +35,7 @@ Ek paket kurmak gerekmez. Ekranda "Aynı ağdakiler" için bir adres yazar. Diğ
 
 ### İnternet
 
-Projeyi Node.js çalıştıran bir barındırma hizmetine kurun. Başlatma komutu `npm start`. GitHub Pages yalnızca dosya yayınladığı için odalar orada çalışmaz, oyun tek bilgisayar modunda açılır.
-
+Projeyi Node.js çalıştıran bir barındırma hizmetine kurun. Başlatma komutu `npm start`. 
 İnternete açmadan önce:
 
 - `LAPI_SIFRE` ayarlayın. Yoksa adresi bilen herkes oda kurabilir.
@@ -50,6 +49,13 @@ Projeyi Node.js çalıştıran bir barındırma hizmetine kurun. Başlatma komut
 | `LAPI_DATA` | Verilerin klasörü | `data` |
 | `LAPI_GUN` | Kullanılmayan odanın silineceği gün sayısı | `30` |
 | `LAPI_PROXY` | Sunucu bir ters vekilin arkasındaysa `1` | kapalı |
+
+### GitHub Pages (github.io)
+
+Sunucu gerekmez ama odalar çalışmaz: oyun tek bilgisayar modunda açılır.
+
+1. Depoda **Settings > Pages > Source** bölümünden **GitHub Actions** seçin.
+2. **Actions > Siteyi yayınla > Run workflow** ile yayınlayın. Sonraki her `main` gönderiminde site kendiliğinden güncellenir.
 
 ## Çocukların gizliliği
 
