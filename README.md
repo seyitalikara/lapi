@@ -91,5 +91,8 @@ Başlangıç için iyi bir iş: `temalar.js` içine yeni bir süs, fikir veya ş
 
 Henüz seçilmedi. Projeyi herkese açmadan önce bir `LICENSE` dosyası ekleyin.
 
+## Oyun linki:
+https://github.com/seyitalikara/lapi#lapi
+
 ## Giriş linki:
 https://seyitalikara.github.io/lapi
