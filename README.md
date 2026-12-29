@@ -90,3 +90,6 @@ Başlangıç için iyi bir iş: `temalar.js` içine yeni bir süs, fikir veya ş
 ## Lisans
 
 Henüz seçilmedi. Projeyi herkese açmadan önce bir `LICENSE` dosyası ekleyin.
+
+## Giriş linki:
+https://seyitalikara.github.io/lapi
